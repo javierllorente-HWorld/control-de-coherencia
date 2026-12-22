@@ -8,7 +8,7 @@
   },
   "scripts": {
     "local": "node --env-file=.env servidor-local.js",
-    "test": "node --test pruebas/agente.test.js",
+    "test": "node --test pruebas/agente.test.js pruebas/informe.test.js",
     "evaluar": "node --env-file=.env pruebas/evaluar.js"
   },
   "dependencies": {

@@ -73,32 +73,23 @@ function tarjeta(h, i) {
   return art;
 }
 
-function informe({ nombre, resultado, decisiones }) {
-  const etiqueta = { error: "Es un error", correcto: "Está bien así", pendiente: "Sin revisar" };
-  return [
-    "# Informe de coherencia", "",
-    `Texto: ${nombre}`,
-    `Fecha: ${new Date().toLocaleDateString("es-AR")}`,
-    `Generado con asistencia de IA (${resultado.modelo ?? "muestra manual"}). Las decisiones son del corrector.`,
-    ...(resultado.origen === "manual" ? ["Hallazgos escritos a mano como muestra de formato."] : []),
-    ...(resultado.completo ? [] : ["Atención: la revisión quedó incompleta."]), "",
-    ...resultado.hallazgos.flatMap((h, i) => [
-      `## ${i + 1}. ${h.titulo}`, "",
-      `Decisión: ${etiqueta[decisiones[i]]}`, "",
-      `- Página ${h.pasaje_a.pagina}: «${h.pasaje_a.cita}»`,
-      `- Página ${h.pasaje_b.pagina}: «${h.pasaje_b.cita}»`, "",
-      h.explicacion, "",
-    ]),
-  ].join("\n");
-}
-
-$("descargar").onclick = () => {
-  const url = URL.createObjectURL(new Blob([informe(actual)], { type: "text/markdown;charset=utf-8" }));
-  const a = crear("a");
-  a.href = url;
-  a.download = "informe-coherencia.md";
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+$("descargar").onclick = async () => {
+  const boton = $("descargar");
+  boton.disabled = true;
+  avisar("");
+  try {
+    const { comoBlob } = await import("./informe.js"); // trae la librería docx recién ahora
+    const url = URL.createObjectURL(await comoBlob(actual));
+    const a = crear("a");
+    a.href = url;
+    a.download = "informe-coherencia.docx";
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
+  } catch {
+    avisar("No se pudo generar el informe. Probá de nuevo; si sigue fallando, recargá la página.");
+  } finally {
+    boton.disabled = false;
+  }
 };
 
 $("ver-ejemplo").onclick = async () => {

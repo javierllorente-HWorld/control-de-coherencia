@@ -67,4 +67,4 @@ npm run local          # abre la página en http://localhost:3000
 
 ## Créditos
 
-Desarrollado con ayuda de Claude. La lectura de PDF usa [PDF.js](https://mozilla.github.io/pdf.js/) (licencia Apache 2.0).
+Desarrollado con ayuda de Claude. La lectura de PDF usa [PDF.js](https://mozilla.github.io/pdf.js/) (licencia Apache 2.0). El informe en Word se arma en el navegador con [docx](https://github.com/dolanmiu/docx) 9.16.2 (licencia MIT).
