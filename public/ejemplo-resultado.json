@@ -1,0 +1,99 @@
+{
+  "origen": "agente",
+  "hallazgos": [
+    {
+      "tipo": "edad",
+      "titulo": "Elena tiene 34 años y luego 41",
+      "explicacion": "Entre la llegada (un lunes de marzo) y el miércoles del plomero no se indica ningún salto de años.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 1,
+        "cita": "Tenía treinta y cuatro años y era la primera vez que heredaba algo."
+      },
+      "pasaje_b": {
+        "pagina": 4,
+        "cita": "había pensado que, a sus cuarenta y un años, empezaba a parecerse a Amalia."
+      }
+    },
+    {
+      "tipo": "hecho de la trama",
+      "titulo": "Recuerda a un padre muerto antes de que naciera",
+      "explicacion": "No puede recordar a su padre enseñándole a nadar si murió antes de su nacimiento. El texto no menciona un padrastro ni presenta el recuerdo como falso.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 2,
+        "cita": "Su padre había muerto dos meses antes de que ella naciera, y su madre no lo nombraba."
+      },
+      "pasaje_b": {
+        "pagina": 5,
+        "cita": "pensó en el río, en el verano en que su padre le enseñó a nadar sosteniéndola por la espalda. Se acordaba de sus manos y de su risa."
+      }
+    },
+    {
+      "tipo": "rasgo físico",
+      "titulo": "Bruno es zurdo, pero solo escribe con la derecha",
+      "explicacion": "El narrador lo presenta como zurdo y después afirma que la derecha es la única mano con la que sabe escribir.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 2,
+        "cita": "Era zurdo y anotó el teléfono del plomero con una letra inclinada, tapando la hoja con el brazo."
+      },
+      "pasaje_b": {
+        "pagina": 4,
+        "cita": "Bruno firmó el recibo con la mano derecha, la única con la que sabía escribir, y le devolvió la birome."
+      }
+    },
+    {
+      "tipo": "lugar u objeto",
+      "titulo": "Casa de una planta con escalera al primer piso",
+      "explicacion": "La casa se describe como de una sola planta, pero Elena sube a dormitorios en un primer piso.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 1,
+        "cita": "La casa era de una sola planta, angosta y larga"
+      },
+      "pasaje_b": {
+        "pagina": 5,
+        "cita": "Elena subió la escalera hasta el primer piso y buscó en los dormitorios alguna otra señal de Ismael."
+      }
+    },
+    {
+      "tipo": "fecha o tiempo",
+      "titulo": "La carta está fechada en 1978 y en 1987",
+      "explicacion": "El año del margen se presenta como la misma fecha del encabezado, que era de 1978. Parece una inversión de cifras.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 3,
+        "cita": "Estaba fechada el 12 de agosto de 1978 y empezaba sin saludo."
+      },
+      "pasaje_b": {
+        "pagina": 5,
+        "cita": "El papel decía 1987 en el margen, en la misma fecha que encabezaba la hoja"
+      }
+    },
+    {
+      "tipo": "nombre",
+      "titulo": "Apellido de Elena: Echeverría o Etcheverry",
+      "explicacion": "El narrador la llama Echeverría, pero luego afirma que su apellido se escribió siempre Etcheverry. Podría explicarse por una diferencia entre grafía legal y usual, pero el texto no lo dice.",
+      "confianza": "alta",
+      "pasaje_a": {
+        "pagina": 1,
+        "cita": "Elena Echeverría llegó a la calle Olavarría un lunes de marzo"
+      },
+      "pasaje_b": {
+        "pagina": 6,
+        "cita": "un sobre a nombre de la señorita Elena Etcheverry, y ella firmó sin corregirlo, porque así se escribía su apellido desde siempre."
+      }
+    }
+  ],
+  "completo": true,
+  "motivo": null,
+  "paginas": 6,
+  "paginasLeidas": 6,
+  "vueltas": 3,
+  "uso": {
+    "entrada": 10224,
+    "salida": 2593
+  },
+  "modelo": "claude-sonnet-5-6"
+}

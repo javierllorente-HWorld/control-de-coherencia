@@ -1,0 +1,20 @@
+{
+  "titulo": "La casa de la calle Olavarría",
+  "paginas": [
+    "Elena Echeverría llegó a la calle Olavarría un lunes de marzo, con una valija y las llaves que le había dado el escribano. Tenía treinta y cuatro años y era la primera vez que heredaba algo. La casa era de una sola planta, angosta y larga, con un patio al fondo donde un limonero seguía dando fruta sin que nadie se lo pidiera. Dejó la valija en el zaguán. Olía a encierro y a papel. La tía Amalia había vivido allí medio siglo y había muerto como vivía, sin avisar.",
+    "En la cocina encontró a Bruno, el hijo del vecino, que había entrado a cerrar la llave del gas. Era zurdo y anotó el teléfono del plomero con una letra inclinada, tapando la hoja con el brazo. Elena le preguntó si conocía bien la casa. Él dijo que no, que nunca había pasado del zaguán. Después le habló de Amalia y ella le contó de su familia, que era poca. Su padre había muerto dos meses antes de que ella naciera, y su madre no lo nombraba.",
+    "Esa noche abrió el aparador. Entre manteles encontró una carta atada con hilo. Estaba fechada el 12 de agosto de 1978 y empezaba sin saludo. La firmaba un hombre llamado Ismael, que pedía perdón por algo que no explicaba. Elena la leyó tres veces, de pie, con la lámpara en la mano. Después la guardó en el bolsillo del saco, como si alguien pudiera venir a reclamarla.",
+    "El miércoles volvió Bruno con el plomero. Elena les ofreció café. Esa mañana se había mirado en el espejo del pasillo y había pensado que, a sus cuarenta y un años, empezaba a parecerse a Amalia. Bruno firmó el recibo con la mano derecha, la única con la que sabía escribir, y le devolvió la birome. Antes de irse miró hacia el patio. —El limonero está más alto —dijo, y enseguida se quedó callado.",
+    "Cuando el plomero se fue, Elena subió la escalera hasta el primer piso y buscó en los dormitorios alguna otra señal de Ismael. No había nada. Se sentó en una cama sin colchón y pensó en el río, en el verano en que su padre le enseñó a nadar sosteniéndola por la espalda. Se acordaba de sus manos y de su risa. Sacó la carta. El papel decía 1987 en el margen, en la misma fecha que encabezaba la hoja, y ella hizo la cuenta de los años con los dedos.",
+    "El viernes Bruno tocó el timbre. —Te mentí —dijo—. Conozco la casa entera. De chico venía todas las tardes. Tu tía me enseñó a leer. Elena lo dejó pasar. En la puerta, el cartero les entregó un sobre a nombre de la señorita Elena Etcheverry, y ella firmó sin corregirlo, porque así se escribía su apellido desde siempre. Adentro había una sola hoja, de Ismael, con la dirección de un hospital. Fueron los dos, sin hablar, bajo la lluvia."
+  ],
+  "errores": [
+    { "id": "edad de Elena", "a": ["treinta y cuatro"], "b": ["cuarenta y un"] },
+    { "id": "mano de Bruno", "a": ["zurdo"], "b": ["mano derecha"] },
+    { "id": "fecha de la carta", "a": ["1978"], "b": ["1987"] },
+    { "id": "plantas de la casa", "a": ["una sola planta"], "b": ["primer piso"] },
+    { "id": "muerte del padre", "a": ["antes de que ella naciera"], "b": ["le enseñó a nadar"] },
+    { "id": "apellido de Elena", "a": ["Echeverría"], "b": ["Etcheverry"] }
+  ],
+  "trampa": { "id": "Bruno miente sobre la casa y después lo confiesa", "a": ["nunca había pasado del zaguán"], "b": ["Conozco la casa entera", "Te mentí", "venía todas las tardes"] }
+}

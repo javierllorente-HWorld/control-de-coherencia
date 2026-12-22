@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Control de coherencia</title>
+<meta name="description" content="Un agente de IA que busca contradicciones en textos narrativos para que las revise un corrector.">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Control de coherencia</h1>
+    <p class="bajada">Un agente de IA lee una narración, busca datos que se contradicen y muestra los dos pasajes. Qué es un error lo decidís vos.</p>
+  </header>
+
+  <section class="inicio" aria-label="Elegir un texto">
+    <div>
+      <h2>Ver el ejemplo</h2>
+      <p>Un cuento breve con errores puestos a propósito, ya analizado.</p>
+      <button id="ver-ejemplo" class="principal">Ver ejemplo</button>
+      <p><a href="cuento-prueba.pdf" download>Descargar el cuento (PDF)</a></p>
+    </div>
+    <form id="formulario">
+      <h2>Analizar un PDF</h2>
+      <label for="archivo">PDF con texto, hasta 40 páginas</label>
+      <input id="archivo" type="file" accept="application/pdf,.pdf" required>
+      <label for="codigo">Código de acceso</label>
+      <input id="codigo" type="password" autocomplete="off" required>
+      <label class="casilla"><input id="permiso" type="checkbox" required>
+        <span>Tengo derecho a usar este texto y no es un manuscrito inédito ni confidencial.</span></label>
+      <button id="analizar">Analizar</button>
+      <p class="nota">El PDF se abre en tu navegador. Su texto se envía a la API de Claude para analizarlo y esta página no lo guarda.</p>
+    </form>
+  </section>
+
+  <p id="aviso" role="alert" hidden></p>
+
+  <section id="progreso" hidden>
+    <h2>Qué está haciendo el agente</h2>
+    <ol id="pasos" aria-live="polite"></ol>
+  </section>
+
+  <section id="resultado" hidden>
+    <div class="cabecera">
+      <h2 id="titulo-resultado" tabindex="-1"></h2>
+      <button id="descargar">Descargar informe</button>
+    </div>
+    <p id="estado"></p>
+    <div id="hallazgos"></div>
+  </section>
+
+  <footer>
+    <p>El agente puede marcar cosas que no son errores y pasar otros por alto. No reemplaza la lectura de un corrector.</p>
+  </footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
